@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>LifeOS</h1>
+        <p>Your personal operating system.</p>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">COMMAND CENTER</p>
+            <h2 id="greeting">Good morning.</h2>
+            <p>Let's make today count.</p>
+        </section>
+
+        <section class="next-action">
+            <span>NEXT ACTION</span>
+            <h2 id="nextTask">Nothing planned yet.</h2>
+            <button onclick="completeTask()">Complete</button>
+        </section>
+
+        <section class="grid">
+
+            <div class="card">
+                <span>🎯</span>
+                <h3>Goals</h3>
+                <p>0 active goals</p>
+            </div>
+
+            <div class="card">
+                <span>📚</span>
+                <h3>Study</h3>
+                <p>0 sessions today</p>
+            </div>
+
+            <div class="card">
+                <span>🚀</span>
+                <h3>Projects</h3>
+                <p>0 active projects</p>
+            </div>
+
+            <div class="card">
+                <span>🧠</span>
+                <h3>Life Brain</h3>
+                <p>Memory initializing...</p>
+            </div>
+
+        </section>
+
+        <section class="commander">
+            <p class="eyebrow">LIFEOS COMMANDER</p>
+            <h2>What do you need?</h2>
+
+            <div class="input-area">
+                <input
+                    id="commandInput"
+                    type="text"
+                    placeholder="Tell LifeOS what you need..."
+                >
+
+                <button onclick="runCommand()">Ask</button>
+            </div>
+
+            <div id="response"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        LifeOS v0.1
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
