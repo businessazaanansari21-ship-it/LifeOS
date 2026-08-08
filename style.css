@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0d10;
+    color: #f5f5f5;
+    min-height: 100vh;
+}
+
+header {
+    padding: 28px 7%;
+    border-bottom: 1px solid #22252a;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header p {
+    color: #8f969f;
+    margin-top: 5px;
+}
+
+main {
+    width: 86%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.hero {
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8f969f;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: clamp(32px, 6vw, 60px);
+}
+
+.hero p:last-child {
+    color: #8f969f;
+    margin-top: 10px;
+}
+
+.next-action {
+    border: 1px solid #292d33;
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 25px;
+    background: #111419;
+}
+
+.next-action span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8f969f;
+}
+
+.next-action h2 {
+    margin: 12px 0 20px;
+}
+
+button {
+    background: #f5f5f5;
+    color: #0b0d10;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: #111419;
+    border: 1px solid #292d33;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.card span {
+    font-size: 24px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.card p {
+    color: #8f969f;
+    margin-top: 7px;
+}
+
+.commander {
+    margin-top: 25px;
+    padding: 28px;
+    border: 1px solid #292d33;
+    border-radius: 18px;
+    background: #111419;
+}
+
+.commander h2 {
+    margin-bottom: 20px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    background: #0b0d10;
+    border: 1px solid #292d33;
+    color: white;
+    padding: 13px;
+    border-radius: 10px;
+    outline: none;
+}
+
+#response {
+    margin-top: 20px;
+    color: #b8bec6;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555b63;
+}
+
+@media (max-width: 600px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .input-area {
+        flex-direction: column;
+    }
+
+}
